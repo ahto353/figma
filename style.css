@@ -1,0 +1,135 @@
+body {
+    background: #000;
+    margin: 0;
+    padding: 40px;
+    font-family: Arial, sans-serif;
+}
+
+.bar {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 10px 0;
+}
+
+.label {
+    color: #ffff33;
+    font-size: 20px;
+    font-weight: bold;
+    margin-right: 20px;
+}
+
+.dotted-line {
+    flex: 1;
+    height: 2px;
+    background-image: linear-gradient(to right, #0094ff 30%, rgba(0,0,0,0) 0%);
+    background-size: 8px 2px;
+    background-repeat: repeat-x;
+}
+
+.icon {
+    width: 28px;
+    height: 28px;
+    border: 2px solid #ffff33;
+    border-radius: 50%;
+    margin-left: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon span {
+    width: 12px;
+    height: 2px;
+    background: #ffff33;
+    margin: 2px 0;
+}
+
+body {
+    background: #000;
+    color: #fff;
+    font-family: "Inter", sans-serif;
+    margin: 0;
+    padding: 40px;
+}
+
+/* HEADER */
+.work-section .work-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 40px;
+}
+
+.work-label {
+    color: #999;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.work-section h1 {
+    font-size: 54px;
+    margin: 10px 0 0;
+    line-height: 1.1;
+}
+
+/* CONTACT BUTTON */
+.contact-btn {
+    background: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+    padding: 10px 20px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.contact-btn .icon {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border: 1px solid #fff;
+    border-radius: 50%;
+    margin-left: 10px;
+}
+
+/* PROJECT GRID */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 26px;
+}
+
+.project-card {
+    background: #111;
+    overflow: hidden;
+}
+
+.project-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* TEXT BELOW EACH CARD */
+.project-card .info {
+    padding: 12px 0;
+}
+
+.project-card h3 {
+    margin: 5px 0 10px;
+    font-size: 16px;
+}
+
+.tags span {
+    font-size: 10px;
+    border: 1px solid #444;
+    padding: 4px 7px;
+    margin-right: 5px;
+    text-transform: uppercase;
+}
+
